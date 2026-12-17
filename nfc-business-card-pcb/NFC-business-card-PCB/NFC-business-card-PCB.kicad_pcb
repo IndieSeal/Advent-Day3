@@ -2066,6 +2066,19 @@
 		(layer "Edge.Cuts")
 		(uuid "36543533-8d73-4589-a248-7f68a117ffbb")
 	)
+	(gr_text "Heyo :D\nI'm Seal!\n\nI make games\nand I like jams\n(both types)"
+		(at 135 98 0)
+		(layer "F.SilkS")
+		(uuid "4bd48543-daf5-4651-be38-fa1ae2b16ad9")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Indie Seal"
 		(at 125 110.5 0)
 		(layer "F.SilkS")
@@ -2275,14 +2288,14 @@
 		)
 	)
 	(barcode
-		(at 170 95 0)
+		(at 126 91 0)
 		(layer "F.SilkS")
-		(size 10 10)
+		(size 15 15)
 		(text "https://portfolio.silly-seals.page")
 		(text_height 0.5)
 		(type qr)
 		(ecc_level Q)
-		(hide no)
+		(hide yes)
 		(knockout no)
 		(uuid "9c27670c-9ecd-4516-9f6b-6e553578e08e")
 	)
