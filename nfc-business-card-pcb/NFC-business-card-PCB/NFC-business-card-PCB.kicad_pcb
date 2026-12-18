@@ -2596,10 +2596,10 @@
 			(xy 132.102412 64.335493) (xy 133.455094 64.26144) (xy 134.985431 64.205755) (xy 136.672362 64.178256)
 		)
 		(stroke
-			(width 0)
+			(width 0.1)
 			(type solid)
 		)
-		(fill yes)
+		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "36543533-8d73-4589-a248-7f68a117ffbb")
 	)
@@ -2825,19 +2825,19 @@
 		)
 	)
 	(gr_text "(probably, keep looking)"
-		(at 164 92 0)
+		(at 164 95 0)
 		(layer "B.SilkS")
 		(uuid "f410734b-229e-4c69-b216-c27cd5554ba5")
 		(effects
 			(font
-				(size 0.5 0.5)
-				(thickness 0.125)
+				(size 1 1)
+				(thickness 0.15)
 			)
 			(justify left bottom mirror)
 		)
 	)
 	(gr_text "There's nothing to\nsee back here!"
-		(at 165 91 0)
+		(at 165 93 0)
 		(layer "B.SilkS")
 		(uuid "dd662549-83e8-4808-b283-cfb28816d731")
 		(effects
